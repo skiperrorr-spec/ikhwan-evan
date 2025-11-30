@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Senjata Wan&Van$ - Home</title>
+    <style>
+    body { font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: url(snjt.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    img{
+        width: 130px;
+        object-fit: cover;
+    }
+
+    header {
+        background-color: #000000;
+        color: white;
+        padding: 1rem;
+        text-align: center; 
+        justify-content: space-between;
+        display: flex;
+        height: 65px;
+    }
+
+    header h2{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        margin-right: 0px;
+        margin-top: 10px;
+        color: gold;
+        font-size: 30px;
+    }
+
+    nav { 
+        margin-top: 2rem; 
+    }
+
+    nav a { 
+        color: white;
+        margin: 0 1rem;
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        text-decoration: underline; 
+    }
+
+    .search{
+        margin: 1rem 0; 
+    }
+
+    .search input {
+        padding: 0.5rem;
+        width: 200px; 
+    }
+  
+  
+    @media (max-width:768px){
+    header{
+      flex-direction: column;
+      justify-content: center;
+      height: auto;
+      padding: 10px 0;
+    }
+    nav{
+      margin-top: 5px;
+    }
+    nav a{
+      margin: 5px;
+    }
+    .search{
+      margin: 10px 0;
+      text-align: center;
+    }
+    }
+  
+    .banner { 
+       
+        object-fit: cover;
+        background-position: center;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        padding: 3rem; 
+    }
+
+    .container { 
+        max-width: 1200px;
+        width: 400px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: white;
+        border-radius: 8px; 
+    }
+
+    @import url(https://fonts.bunny.net/css?family=playfair-display:600);
+        
+    :root {
+      --bar-scale-y: 0;
+      --sparkle-color: rgb(253 244 215 / 40%);
+    }
+    
+    @keyframes pop-word {
+      to {
+        transform: rotateX(0);
+      }
+    }
+    
+    @keyframes show {
+      to {
+        opacity: 1;
+      }
+    }
+    
+    @keyframes bar-scale {
+      to {
+        transform: scaleY(1);
+      }
+    }
+    
+    @keyframes sparkle {
+      0% {
+        transform: scale(0);
+      }
+    
+      60% {
+        transform: scale(1) translate(4px, 1px) rotate(8deg);
+      }
+    
+      100% {
+        transform: scale(0) translate(4px, 1px) rotate(8deg);
+      }
+    }
+    
+    @keyframes shimmer {
+      to {
+        text-shadow: 0 0 8px red;
+      }
+    }
+    
+    
+    h1 {
+      color: white;
+      font-family: "Playfair Display", Vidaloka, serif;
+      font-size: 4rem;
+      line-height: 0.85;
+      perspective: 500px;
+    }
+    
+    .word {
+      display: block;
+      animation: show 0.01s forwards, pop-word 1.5s forwards;
+      animation-timing-function: cubic-bezier(0.14, 1.23, 0.33, 1.16);
+      opacity: 0;
+      transform: rotateX(120deg);
+      transform-origin: 50% 100%;
+    }
+    
+    .word:nth-of-type(2) {
+      padding: 0 2rem;
+      animation-delay: 1.5s;
+      color: gold;
+    }
+    
+    .superscript {
+      position: relative;
+      animation-delay: 3.6s;
+      display: inline-block;
+      animation-duration: 0.25s;
+      animation-name: shimmer;
+      vertical-align: text-top;
+    }
+    
+    /* bars */
+    .superscript::before {
+      --bar-width: 40%;
+      position: absolute;
+      top: 27%;
+      left: 40%;
+      width: 30%;
+      height: 70%;
+      animation: bar-scale 0.25s linear 3s 1 forwards;
+      background: linear-gradient(
+        to right,
+        gold var(--bar-width),
+        transparent var(--bar-width) calc(100% - var(--bar-width)),
+        gold calc(100% - var(--bar-width))
+      );
+      content: "";
+      transform: scaleY(var(--bar-scale-y));
+    }
+    
+    /* sparkle */
+    .superscript::after {
+      --size: 10rem;
+      position: absolute;
+      transform: translateX(-50%);
+      top: -100%;
+      left: -260%;
+      width: var(--size);
+      height: var(--size);
+      animation: sparkle 0.4s linear 3.5s 1 forwards;
+      background: radial-gradient(
+          circle at center,
+          rgba(252 249 241 / 94%) 0% 7%,
+          transparent 7% 100%
+        ),
+        conic-gradient(
+          transparent 0deg 18deg,
+          var(--sparkle-color) 18deg,
+          transparent 20deg 40deg,
+          var(--sparkle-color) 40deg,
+          transparent 43deg 87deg,
+          var(--sparkle-color) 87deg,
+          transparent 95deg 175deg,
+          var(--sparkle-color) 175deg,
+          transparent 178deg 220deg,
+          var(--sparkle-color) 220deg,
+          transparent 222deg 270deg,
+          var(--sparkle-color) 270deg,
+          transparent 275deg 300deg,
+          var(--sparkle-color) 300deg,
+          transparent 303deg 360deg
+        );
+    
+      border-radius: 50%;
+      clip-path: polygon(
+        50% 0,
+        59.13% 26.64%,
+        85.13% -2.35%,
+        100% 50%,
+        50% 100%,
+        0 50%,
+        31.39% 34.86%
+      );
+    
+      content: "";
+    
+      filter: blur(1px);
+    
+      transform: scale(0);
+    }
+    
+    @media screen and (max-width: 600px) {
+    h1 {
+        font-size: 5rem;
+      }
+    
+      /* sparkle */
+    .superscript::after {
+        --size: 6rem;
+      }
+    }
+    
+    
+    footer { 
+        background-color: #000000;
+        color: white;
+         text-align: center;
+         margin-top: 30.3px;
+         height: auto;
+         padding: 1rem;
+    }
+
+    footer a { 
+        color: white;
+        margin: 0 0.5rem;
+        text-decoration: none; 
+    }
+
+    footer button { 
+            background-color: gold;
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            cursor: pointer; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="logo" class="logo">
+        <h2>Wan & Van Gun$</h2>
+        <div class="search">
+            <input type="text" id="search" placeholder="Cari produk...">
+            <button onclick="searchProduct()">Cari</button>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="keranjang.html">🛒(<span id="cart-count">0</span>)</a>
+            <a href="login.html" id="account-link">Login</a>
+        </nav>
+    </header>
+    <div class="banner">
+        <h1> <span class="word">Selamat Datang di Toko</span><span class="word">Wan & Van Gun<span class="superscript">s</span></span></h1>
+        <p>Temukan senjata terbaikmu di sini!</p>
+        <a href="shop.html" style="background-color: gold; color: #000000; padding: 0.5rem 1rem; text-decoration: none; border-radius: 4px;">Belanja Sekarang</a>
+    </div>
+    
+    <footer>
+        <p>&copy; wan & van gun$|Semua hak dilindungi.</p>
+        <form onsubmit="subscribeNewsletter(); return false;">
+            <input type="email" placeholder="Email untuk newsletter" required>
+            <button type="submit">KIRIM</button>
+        </form>
+    </footer>
+
+    <script>
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            document.getElementById('cart-count').textContent = cart.length;
+        }
+        function searchProduct() {
+            const query = document.getElementById('search').value.toLowerCase();
+            alert('Pencarian untuk: ' + query + ' (simulasi - arahkan ke shop.html)');
+            window.location.href = 'shop.html';
+        }
+        function subscribeNewsletter() {
+            alert('Terima kasih!.');
+        }
+        updateCartCount();
+    </script>
+</body>
+</html>
